@@ -1,0 +1,43 @@
+
+[
+  {
+    "query": "I forgot the password to my account",
+    "expected_faq_id": 1
+  },
+  {
+    "query": "My account is blocked and I cannot access it",
+    "expected_faq_id": 2
+  },
+  {
+    "query": "I need to connect to the company wireless network",
+    "expected_faq_id": 6
+  },
+  {
+    "query": "The internet is extremely slow on my laptop",
+    "expected_faq_id": 7
+  },
+  {
+    "query": "I cannot establish a secure remote connection to work",
+    "expected_faq_id": 9
+  },
+  {
+    "query": "My computer takes too long to respond",
+    "expected_faq_id": 14
+  },
+  {
+    "query": "My notebook battery is not gaining charge",
+    "expected_faq_id": 16
+  },
+  {
+    "query": "The office printer won't print because it is disconnected",
+    "expected_faq_id": 22
+  },
+  {
+    "query": "I think someone sent me a fraudulent email",
+    "expected_faq_id": 26
+  },
+  {
+    "query": "I need to get back a document that I accidentally removed",
+    "expected_faq_id": 32
+  }
+]

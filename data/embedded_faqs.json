@@ -1,0 +1,252 @@
+[
+    {
+        "id": 1,
+        "question": "How do I reset my account password?",
+        "answer": "Use the Forgot Password option on the login page and follow the instructions sent to your registered email."
+    },
+    {
+        "id": 2,
+        "question": "How can I unlock my locked account?",
+        "answer": "Contact IT support and complete the identity verification process to unlock your account."
+    },
+    {
+        "id": 3,
+        "question": "How do I change my registered email address?",
+        "answer": "Open account settings, update your email address, and verify the new email."
+    },
+    {
+        "id": 4,
+        "question": "What should I do if I cannot log in?",
+        "answer": "Check your credentials and internet connection. If the issue continues, contact IT support."
+    },
+    {
+        "id": 5,
+        "question": "How do I enable two-factor authentication?",
+        "answer": "Open security settings, enable two-factor authentication, and follow the setup instructions."
+    },
+    {
+        "id": 6,
+        "question": "How can I connect to the office Wi-Fi?",
+        "answer": "Select the office network and sign in using your company credentials."
+    },
+    {
+        "id": 7,
+        "question": "Why is my internet connection slow?",
+        "answer": "Restart your router, check network usage, and contact IT support if the issue persists."
+    },
+    {
+        "id": 8,
+        "question": "How do I configure a VPN?",
+        "answer": "Install the approved VPN client and sign in using your organization credentials."
+    },
+    {
+        "id": 9,
+        "question": "What should I do if the VPN is not connecting?",
+        "answer": "Check your internet connection, restart the VPN client, and contact IT support if needed."
+    },
+    {
+        "id": 10,
+        "question": "How can I request access to a shared folder?",
+        "answer": "Submit an access request to your department administrator or IT team."
+    },
+    {
+        "id": 11,
+        "question": "How do I install approved software?",
+        "answer": "Use the company's software portal or submit an installation request to IT support."
+    },
+    {
+        "id": 12,
+        "question": "What should I do if an application crashes?",
+        "answer": "Restart the application and device, check for updates, and report repeated crashes to IT."
+    },
+    {
+        "id": 13,
+        "question": "How do I update my operating system?",
+        "answer": "Open system settings, check for updates, and install the approved updates."
+    },
+    {
+        "id": 14,
+        "question": "Why is my laptop running slowly?",
+        "answer": "Close unused applications, check available storage, and contact IT support if performance remains poor."
+    },
+    {
+        "id": 15,
+        "question": "How do I check laptop storage space?",
+        "answer": "Open storage settings to view used and available disk space."
+    },
+    {
+        "id": 16,
+        "question": "What should I do if my laptop battery is not charging?",
+        "answer": "Check the power connection and charger. If the issue continues, raise a hardware support request."
+    },
+    {
+        "id": 17,
+        "question": "How can I connect a second monitor?",
+        "answer": "Connect the monitor using a compatible cable and configure display settings."
+    },
+    {
+        "id": 18,
+        "question": "Why is my laptop overheating?",
+        "answer": "Keep ventilation areas clear, close resource-heavy applications, and contact IT for persistent overheating."
+    },
+    {
+        "id": 19,
+        "question": "How do I request a replacement laptop?",
+        "answer": "Submit a hardware replacement request with the reason to your IT department."
+    },
+    {
+        "id": 20,
+        "question": "What should I do if my keyboard is not working?",
+        "answer": "Reconnect the keyboard if external, restart the device, and report persistent issues to IT."
+    },
+    {
+        "id": 21,
+        "question": "How can I print a document?",
+        "answer": "Select an available printer, open print settings, and send your document to print."
+    },
+    {
+        "id": 22,
+        "question": "Why is the printer showing offline?",
+        "answer": "Check the printer power and network connection, then restart the printer if necessary."
+    },
+    {
+        "id": 23,
+        "question": "How do I install a network printer?",
+        "answer": "Open printer settings, add a network printer, and select the printer provided by IT."
+    },
+    {
+        "id": 24,
+        "question": "What should I do if a printer has a paper jam?",
+        "answer": "Follow the printer's instructions to remove the jam safely and contact support if it persists."
+    },
+    {
+        "id": 25,
+        "question": "How can I scan a document?",
+        "answer": "Place the document in the scanner, select scan settings, and save the scanned file."
+    },
+    {
+        "id": 26,
+        "question": "How do I report a phishing email?",
+        "answer": "Use the company's phishing report option or forward the suspicious email to the security team."
+    },
+    {
+        "id": 27,
+        "question": "What should I do if I suspect malware?",
+        "answer": "Stop interacting with suspicious files and contact the organization's security team immediately."
+    },
+    {
+        "id": 28,
+        "question": "How can I create a strong password?",
+        "answer": "Use a long, unique password with a mix of character types and avoid reusing passwords."
+    },
+    {
+        "id": 29,
+        "question": "Why should I lock my computer when away?",
+        "answer": "Locking your computer prevents unauthorized people from accessing your active session."
+    },
+    {
+        "id": 30,
+        "question": "How do I report a security incident?",
+        "answer": "Report the incident promptly through your organization's security reporting process."
+    },
+    {
+        "id": 31,
+        "question": "How can I back up my important files?",
+        "answer": "Save files to the approved company backup or cloud storage location."
+    },
+    {
+        "id": 32,
+        "question": "How do I restore a deleted file?",
+        "answer": "Check the recycle bin or contact IT support to ask whether the file can be restored from backup."
+    },
+    {
+        "id": 33,
+        "question": "How can I access company files remotely?",
+        "answer": "Connect through the approved VPN and use your organization's authorized file-sharing platform."
+    },
+    {
+        "id": 34,
+        "question": "Why am I unable to open a shared document?",
+        "answer": "Check your permissions and network connection, then request access if necessary."
+    },
+    {
+        "id": 35,
+        "question": "How do I share a file securely?",
+        "answer": "Use the approved company file-sharing platform and grant access only to intended recipients."
+    },
+    {
+        "id": 36,
+        "question": "How can I schedule an online meeting?",
+        "answer": "Open your calendar application, create an event, and invite the required participants."
+    },
+    {
+        "id": 37,
+        "question": "Why is my microphone not working in meetings?",
+        "answer": "Check microphone permissions, selected audio device, and application settings."
+    },
+    {
+        "id": 38,
+        "question": "How do I fix camera problems during a video call?",
+        "answer": "Check camera permissions, close other applications using the camera, and verify the selected device."
+    },
+    {
+        "id": 39,
+        "question": "How can I change my email signature?",
+        "answer": "Open your email settings, locate the signature section, and update your signature."
+    },
+    {
+        "id": 40,
+        "question": "Why am I not receiving company emails?",
+        "answer": "Check spam and mailbox storage, verify your internet connection, and contact IT support."
+    },
+    {
+        "id": 41,
+        "question": "How do I configure email on my phone?",
+        "answer": "Install the approved email application and sign in using your company account."
+    },
+    {
+        "id": 42,
+        "question": "How can I check my system information?",
+        "answer": "Open system settings and view the device specifications and operating system details."
+    },
+    {
+        "id": 43,
+        "question": "What should I do if my computer does not start?",
+        "answer": "Check the power supply and connections. If it still does not start, contact hardware support."
+    },
+    {
+        "id": 44,
+        "question": "How do I request technical support?",
+        "answer": "Create a support ticket through the company's IT helpdesk portal."
+    },
+    {
+        "id": 45,
+        "question": "How can I track my support ticket?",
+        "answer": "Log in to the IT helpdesk portal and check the status using your ticket number."
+    },
+    {
+        "id": 46,
+        "question": "How do I request access to a new application?",
+        "answer": "Submit an application access request with business justification through the IT portal."
+    },
+    {
+        "id": 47,
+        "question": "What should I do if my screen is flickering?",
+        "answer": "Check display connections and update approved graphics drivers. Report persistent problems to IT."
+    },
+    {
+        "id": 48,
+        "question": "How can I change my default browser?",
+        "answer": "Open system settings, navigate to default applications, and select your preferred approved browser."
+    },
+    {
+        "id": 49,
+        "question": "Why is my computer restarting unexpectedly?",
+        "answer": "Check for pending updates and recurring system errors, then report the issue to IT support."
+    },
+    {
+        "id": 50,
+        "question": "How do I contact the IT helpdesk?",
+        "answer": "Use the organization's IT helpdesk portal or its official support contact details."
+    }
+]
