@@ -84,3 +84,9 @@ Hit Rate@3: 100.00%%
 - Worked with a vector database using Qdrant.
 - Implemented top-k semantic search.
 - Evaluated retrieval performance using Hit Rate@3.
+
+## Day 7 Submission
+
+Completed the Embeddings and Vector Search task as part of the Agentic AI Internship.
+
+Implemented semantic FAQ search using Sentence Transformers and Qdrant, with retrieval performance evaluated using Hit Rate@3.
